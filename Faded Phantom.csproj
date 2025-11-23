@@ -24,7 +24,7 @@
 
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>icon.png</PackageIcon>
-    <RepositoryUrl>https://github.com/spaet1s/Faded Phantom</RepositoryUrl>
+    <RepositoryUrl>https://github.com/spaet1s/Faded-Phantom</RepositoryUrl>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="BepInEx.Analyzers" Version="1.0.8" PrivateAssets="all" />

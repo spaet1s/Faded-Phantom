@@ -7,7 +7,7 @@ using HutongGames.PlayMaker;
 using HutongGames.PlayMaker.Actions;
 using UnityEngine;
 
-namespace phantom;
+namespace FadedPhantom;
 
 [BepInPlugin("com.tj.phantom", "Faded Phantom", "1.0.0")]
 public class FadedPhantom : BaseUnityPlugin

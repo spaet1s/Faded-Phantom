@@ -8,7 +8,7 @@ namespace = "spaet1s"
 description = "Example mod description"
 
 # Replace this with a correct repo URL if the default is not accurate
-websiteUrl = "https://github.com/spaet1s/FadedPhantom"
+websiteUrl = "https://github.com/spaet1s/Faded-Phantom"
 containsNsfwContent = false
 
 
